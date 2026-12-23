@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /Photos-client/
+Disallow: /Design%20UI%20UX.png.png
+
+Sitemap: https://najdassistance.com/sitemap.xml
