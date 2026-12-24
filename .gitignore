@@ -1,4 +1,11 @@
-﻿/Photos-client/
+/Photos-client/
 /Design UI UX.png.png
 .DS_Store
 Thumbs.db
+/public/
+/node_modules/
+
+/docs/seo/
+/Najd-Assistance-Codex-SEO.md
+
+/content/drafts.json

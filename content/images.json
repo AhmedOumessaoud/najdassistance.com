@@ -1,0 +1,838 @@
+{
+  "ambulance-desert": {
+    "src": "assets/images/ambulance-desert.webp",
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "assets/images/ambulance-desert-w160.webp",
+        "width": 160,
+        "height": 90
+      },
+      {
+        "src": "assets/images/ambulance-desert-w320.webp",
+        "width": 320,
+        "height": 180
+      },
+      {
+        "src": "assets/images/ambulance-desert-w480.webp",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "src": "assets/images/ambulance-desert-w768.webp",
+        "width": 768,
+        "height": 432
+      },
+      {
+        "src": "assets/images/ambulance-desert-w960.webp",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "assets/images/ambulance-desert-w1280.webp",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "src": "assets/images/ambulance-desert.webp",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "avif": [
+      {
+        "src": "assets/images/ambulance-desert-w160.avif",
+        "width": 160,
+        "height": 90
+      },
+      {
+        "src": "assets/images/ambulance-desert-w320.avif",
+        "width": 320,
+        "height": 180
+      },
+      {
+        "src": "assets/images/ambulance-desert-w480.avif",
+        "width": 480,
+        "height": 270
+      },
+      {
+        "src": "assets/images/ambulance-desert-w768.avif",
+        "width": 768,
+        "height": 432
+      },
+      {
+        "src": "assets/images/ambulance-desert-w960.avif",
+        "width": 960,
+        "height": 540
+      },
+      {
+        "src": "assets/images/ambulance-desert-w1280.avif",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "src": "assets/images/ambulance-desert.avif",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "illustration": false
+  },
+  "ambulance-medicalisee": {
+    "src": "assets/images/ambulance-medicalisee.webp",
+    "width": 787,
+    "height": 1400,
+    "variants": [
+      {
+        "src": "assets/images/ambulance-medicalisee-w160.webp",
+        "width": 160,
+        "height": 285
+      },
+      {
+        "src": "assets/images/ambulance-medicalisee-w320.webp",
+        "width": 320,
+        "height": 569
+      },
+      {
+        "src": "assets/images/ambulance-medicalisee-w480.webp",
+        "width": 480,
+        "height": 854
+      },
+      {
+        "src": "assets/images/ambulance-medicalisee-w768.webp",
+        "width": 768,
+        "height": 1366
+      },
+      {
+        "src": "assets/images/ambulance-medicalisee.webp",
+        "width": 787,
+        "height": 1400
+      }
+    ],
+    "avif": [
+      {
+        "src": "assets/images/ambulance-medicalisee-w160.avif",
+        "width": 160,
+        "height": 285
+      },
+      {
+        "src": "assets/images/ambulance-medicalisee-w320.avif",
+        "width": 320,
+        "height": 569
+      },
+      {
+        "src": "assets/images/ambulance-medicalisee-w480.avif",
+        "width": 480,
+        "height": 854
+      },
+      {
+        "src": "assets/images/ambulance-medicalisee-w768.avif",
+        "width": 768,
+        "height": 1366
+      },
+      {
+        "src": "assets/images/ambulance-medicalisee.avif",
+        "width": 787,
+        "height": 1400
+      }
+    ],
+    "illustration": false
+  },
+  "ambulance-montagne": {
+    "src": "assets/images/ambulance-montagne.webp",
+    "width": 1080,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "assets/images/ambulance-montagne-w160.webp",
+        "width": 160,
+        "height": 160
+      },
+      {
+        "src": "assets/images/ambulance-montagne-w320.webp",
+        "width": 320,
+        "height": 320
+      },
+      {
+        "src": "assets/images/ambulance-montagne-w480.webp",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "assets/images/ambulance-montagne-w768.webp",
+        "width": 768,
+        "height": 768
+      },
+      {
+        "src": "assets/images/ambulance-montagne-w960.webp",
+        "width": 960,
+        "height": 960
+      },
+      {
+        "src": "assets/images/ambulance-montagne.webp",
+        "width": 1080,
+        "height": 1080
+      }
+    ],
+    "avif": [
+      {
+        "src": "assets/images/ambulance-montagne-w160.avif",
+        "width": 160,
+        "height": 160
+      },
+      {
+        "src": "assets/images/ambulance-montagne-w320.avif",
+        "width": 320,
+        "height": 320
+      },
+      {
+        "src": "assets/images/ambulance-montagne-w480.avif",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "assets/images/ambulance-montagne-w768.avif",
+        "width": 768,
+        "height": 768
+      },
+      {
+        "src": "assets/images/ambulance-montagne-w960.avif",
+        "width": 960,
+        "height": 960
+      },
+      {
+        "src": "assets/images/ambulance-montagne.avif",
+        "width": 1080,
+        "height": 1080
+      }
+    ],
+    "illustration": false
+  },
+  "ambulance": {
+    "src": "assets/images/ambulance.webp",
+    "width": 1050,
+    "height": 1400,
+    "variants": [
+      {
+        "src": "assets/images/ambulance-w160.webp",
+        "width": 160,
+        "height": 213
+      },
+      {
+        "src": "assets/images/ambulance-w320.webp",
+        "width": 320,
+        "height": 427
+      },
+      {
+        "src": "assets/images/ambulance-w480.webp",
+        "width": 480,
+        "height": 640
+      },
+      {
+        "src": "assets/images/ambulance-w768.webp",
+        "width": 768,
+        "height": 1024
+      },
+      {
+        "src": "assets/images/ambulance-w960.webp",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "assets/images/ambulance.webp",
+        "width": 1050,
+        "height": 1400
+      }
+    ],
+    "avif": [
+      {
+        "src": "assets/images/ambulance-w160.avif",
+        "width": 160,
+        "height": 213
+      },
+      {
+        "src": "assets/images/ambulance-w320.avif",
+        "width": 320,
+        "height": 427
+      },
+      {
+        "src": "assets/images/ambulance-w480.avif",
+        "width": 480,
+        "height": 640
+      },
+      {
+        "src": "assets/images/ambulance-w768.avif",
+        "width": 768,
+        "height": 1024
+      },
+      {
+        "src": "assets/images/ambulance-w960.avif",
+        "width": 960,
+        "height": 1280
+      },
+      {
+        "src": "assets/images/ambulance.avif",
+        "width": 1050,
+        "height": 1400
+      }
+    ],
+    "illustration": false
+  },
+  "equipe": {
+    "src": "assets/images/equipe.webp",
+    "width": 720,
+    "height": 720,
+    "variants": [
+      {
+        "src": "assets/images/equipe-w160.webp",
+        "width": 160,
+        "height": 160
+      },
+      {
+        "src": "assets/images/equipe-w320.webp",
+        "width": 320,
+        "height": 320
+      },
+      {
+        "src": "assets/images/equipe-w480.webp",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "assets/images/equipe.webp",
+        "width": 720,
+        "height": 720
+      }
+    ],
+    "avif": [
+      {
+        "src": "assets/images/equipe-w160.avif",
+        "width": 160,
+        "height": 160
+      },
+      {
+        "src": "assets/images/equipe-w320.avif",
+        "width": 320,
+        "height": 320
+      },
+      {
+        "src": "assets/images/equipe-w480.avif",
+        "width": 480,
+        "height": 480
+      },
+      {
+        "src": "assets/images/equipe.avif",
+        "width": 720,
+        "height": 720
+      }
+    ],
+    "illustration": false
+  },
+  "evacuation-sanitaire": {
+    "src": "assets/images/evacuation-sanitaire.webp",
+    "width": 1440,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "assets/images/evacuation-sanitaire-w160.webp",
+        "width": 160,
+        "height": 120
+      },
+      {
+        "src": "assets/images/evacuation-sanitaire-w320.webp",
+        "width": 320,
+        "height": 240
+      },
+      {
+        "src": "assets/images/evacuation-sanitaire-w480.webp",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "src": "assets/images/evacuation-sanitaire-w768.webp",
+        "width": 768,
+        "height": 576
+      },
+      {
+        "src": "assets/images/evacuation-sanitaire-w960.webp",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "assets/images/evacuation-sanitaire-w1280.webp",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "assets/images/evacuation-sanitaire.webp",
+        "width": 1440,
+        "height": 1080
+      }
+    ],
+    "avif": [
+      {
+        "src": "assets/images/evacuation-sanitaire-w160.avif",
+        "width": 160,
+        "height": 120
+      },
+      {
+        "src": "assets/images/evacuation-sanitaire-w320.avif",
+        "width": 320,
+        "height": 240
+      },
+      {
+        "src": "assets/images/evacuation-sanitaire-w480.avif",
+        "width": 480,
+        "height": 360
+      },
+      {
+        "src": "assets/images/evacuation-sanitaire-w768.avif",
+        "width": 768,
+        "height": 576
+      },
+      {
+        "src": "assets/images/evacuation-sanitaire-w960.avif",
+        "width": 960,
+        "height": 720
+      },
+      {
+        "src": "assets/images/evacuation-sanitaire-w1280.avif",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "assets/images/evacuation-sanitaire.avif",
+        "width": 1440,
+        "height": 1080
+      }
+    ],
+    "illustration": false
+  },
+  "favicon": {
+    "src": "assets/images/favicon.png",
+    "width": 64,
+    "height": 47,
+    "variants": [
+      {
+        "src": "assets/images/favicon.png",
+        "width": 64,
+        "height": 47
+      }
+    ],
+    "illustration": false
+  },
+  "hero-flotte": {
+    "src": "assets/images/hero-flotte.webp",
+    "width": 1600,
+    "height": 1204,
+    "variants": [
+      {
+        "src": "assets/images/hero-flotte-w160.webp",
+        "width": 160,
+        "height": 120
+      },
+      {
+        "src": "assets/images/hero-flotte-w320.webp",
+        "width": 320,
+        "height": 241
+      },
+      {
+        "src": "assets/images/hero-flotte-w480.webp",
+        "width": 480,
+        "height": 361
+      },
+      {
+        "src": "assets/images/hero-flotte-w768.webp",
+        "width": 768,
+        "height": 578
+      },
+      {
+        "src": "assets/images/hero-flotte-w960.webp",
+        "width": 960,
+        "height": 722
+      },
+      {
+        "src": "assets/images/hero-flotte-w1280.webp",
+        "width": 1280,
+        "height": 963
+      },
+      {
+        "src": "assets/images/hero-flotte.webp",
+        "width": 1600,
+        "height": 1204
+      }
+    ],
+    "avif": [
+      {
+        "src": "assets/images/hero-flotte-w160.avif",
+        "width": 160,
+        "height": 120
+      },
+      {
+        "src": "assets/images/hero-flotte-w320.avif",
+        "width": 320,
+        "height": 241
+      },
+      {
+        "src": "assets/images/hero-flotte-w480.avif",
+        "width": 480,
+        "height": 361
+      },
+      {
+        "src": "assets/images/hero-flotte-w768.avif",
+        "width": 768,
+        "height": 578
+      },
+      {
+        "src": "assets/images/hero-flotte-w960.avif",
+        "width": 960,
+        "height": 722
+      },
+      {
+        "src": "assets/images/hero-flotte-w1280.avif",
+        "width": 1280,
+        "height": 963
+      },
+      {
+        "src": "assets/images/hero-flotte.avif",
+        "width": 1600,
+        "height": 1204
+      }
+    ],
+    "illustration": false
+  },
+  "intervention-montagne": {
+    "src": "assets/images/intervention-montagne.webp",
+    "width": 945,
+    "height": 943,
+    "variants": [
+      {
+        "src": "assets/images/intervention-montagne-w160.webp",
+        "width": 160,
+        "height": 160
+      },
+      {
+        "src": "assets/images/intervention-montagne-w320.webp",
+        "width": 320,
+        "height": 319
+      },
+      {
+        "src": "assets/images/intervention-montagne-w480.webp",
+        "width": 480,
+        "height": 479
+      },
+      {
+        "src": "assets/images/intervention-montagne-w768.webp",
+        "width": 768,
+        "height": 766
+      },
+      {
+        "src": "assets/images/intervention-montagne.webp",
+        "width": 945,
+        "height": 943
+      }
+    ],
+    "avif": [
+      {
+        "src": "assets/images/intervention-montagne-w160.avif",
+        "width": 160,
+        "height": 160
+      },
+      {
+        "src": "assets/images/intervention-montagne-w320.avif",
+        "width": 320,
+        "height": 319
+      },
+      {
+        "src": "assets/images/intervention-montagne-w480.avif",
+        "width": 480,
+        "height": 479
+      },
+      {
+        "src": "assets/images/intervention-montagne-w768.avif",
+        "width": 768,
+        "height": 766
+      },
+      {
+        "src": "assets/images/intervention-montagne.avif",
+        "width": 945,
+        "height": 943
+      }
+    ],
+    "illustration": false
+  },
+  "intervention": {
+    "src": "assets/images/intervention.webp",
+    "width": 896,
+    "height": 1195,
+    "variants": [
+      {
+        "src": "assets/images/intervention-w160.webp",
+        "width": 160,
+        "height": 213
+      },
+      {
+        "src": "assets/images/intervention-w320.webp",
+        "width": 320,
+        "height": 427
+      },
+      {
+        "src": "assets/images/intervention-w480.webp",
+        "width": 480,
+        "height": 640
+      },
+      {
+        "src": "assets/images/intervention-w768.webp",
+        "width": 768,
+        "height": 1024
+      },
+      {
+        "src": "assets/images/intervention.webp",
+        "width": 896,
+        "height": 1195
+      }
+    ],
+    "avif": [
+      {
+        "src": "assets/images/intervention-w160.avif",
+        "width": 160,
+        "height": 213
+      },
+      {
+        "src": "assets/images/intervention-w320.avif",
+        "width": 320,
+        "height": 427
+      },
+      {
+        "src": "assets/images/intervention-w480.avif",
+        "width": 480,
+        "height": 640
+      },
+      {
+        "src": "assets/images/intervention-w768.avif",
+        "width": 768,
+        "height": 1024
+      },
+      {
+        "src": "assets/images/intervention.avif",
+        "width": 896,
+        "height": 1195
+      }
+    ],
+    "illustration": false
+  },
+  "logo-symbole": {
+    "src": "assets/images/logo-symbole.webp",
+    "width": 330,
+    "height": 200,
+    "variants": [
+      {
+        "src": "assets/images/logo-symbole.webp",
+        "width": 330,
+        "height": 200
+      }
+    ],
+    "illustration": false
+  },
+  "service-funeraire": {
+    "src": "assets/images/service-funeraire.webp",
+    "width": 787,
+    "height": 1400,
+    "variants": [
+      {
+        "src": "assets/images/service-funeraire-w160.webp",
+        "width": 160,
+        "height": 285
+      },
+      {
+        "src": "assets/images/service-funeraire-w320.webp",
+        "width": 320,
+        "height": 569
+      },
+      {
+        "src": "assets/images/service-funeraire-w480.webp",
+        "width": 480,
+        "height": 854
+      },
+      {
+        "src": "assets/images/service-funeraire-w768.webp",
+        "width": 768,
+        "height": 1366
+      },
+      {
+        "src": "assets/images/service-funeraire.webp",
+        "width": 787,
+        "height": 1400
+      }
+    ],
+    "avif": [
+      {
+        "src": "assets/images/service-funeraire-w160.avif",
+        "width": 160,
+        "height": 285
+      },
+      {
+        "src": "assets/images/service-funeraire-w320.avif",
+        "width": 320,
+        "height": 569
+      },
+      {
+        "src": "assets/images/service-funeraire-w480.avif",
+        "width": 480,
+        "height": 854
+      },
+      {
+        "src": "assets/images/service-funeraire-w768.avif",
+        "width": 768,
+        "height": 1366
+      },
+      {
+        "src": "assets/images/service-funeraire.avif",
+        "width": 787,
+        "height": 1400
+      }
+    ],
+    "illustration": true
+  },
+  "soins-domicile-illustration": {
+    "src": "assets/images/soins-domicile-illustration.webp",
+    "width": 1000,
+    "height": 667,
+    "variants": [
+      {
+        "src": "assets/images/soins-domicile-illustration-w160.webp",
+        "width": 160,
+        "height": 107
+      },
+      {
+        "src": "assets/images/soins-domicile-illustration-w320.webp",
+        "width": 320,
+        "height": 213
+      },
+      {
+        "src": "assets/images/soins-domicile-illustration-w480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "assets/images/soins-domicile-illustration-w768.webp",
+        "width": 768,
+        "height": 512
+      },
+      {
+        "src": "assets/images/soins-domicile-illustration-w960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/soins-domicile-illustration.webp",
+        "width": 1000,
+        "height": 667
+      }
+    ],
+    "avif": [
+      {
+        "src": "assets/images/soins-domicile-illustration-w160.avif",
+        "width": 160,
+        "height": 107
+      },
+      {
+        "src": "assets/images/soins-domicile-illustration-w320.avif",
+        "width": 320,
+        "height": 213
+      },
+      {
+        "src": "assets/images/soins-domicile-illustration-w480.avif",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "assets/images/soins-domicile-illustration-w768.avif",
+        "width": 768,
+        "height": 512
+      },
+      {
+        "src": "assets/images/soins-domicile-illustration-w960.avif",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/soins-domicile-illustration.avif",
+        "width": 1000,
+        "height": 667
+      }
+    ],
+    "illustration": true
+  },
+  "soins-illustration": {
+    "src": "assets/images/soins-illustration.webp",
+    "width": 1000,
+    "height": 667,
+    "variants": [
+      {
+        "src": "assets/images/soins-illustration-w160.webp",
+        "width": 160,
+        "height": 107
+      },
+      {
+        "src": "assets/images/soins-illustration-w320.webp",
+        "width": 320,
+        "height": 213
+      },
+      {
+        "src": "assets/images/soins-illustration-w480.webp",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "assets/images/soins-illustration-w768.webp",
+        "width": 768,
+        "height": 512
+      },
+      {
+        "src": "assets/images/soins-illustration-w960.webp",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/soins-illustration.webp",
+        "width": 1000,
+        "height": 667
+      }
+    ],
+    "avif": [
+      {
+        "src": "assets/images/soins-illustration-w160.avif",
+        "width": 160,
+        "height": 107
+      },
+      {
+        "src": "assets/images/soins-illustration-w320.avif",
+        "width": 320,
+        "height": 213
+      },
+      {
+        "src": "assets/images/soins-illustration-w480.avif",
+        "width": 480,
+        "height": 320
+      },
+      {
+        "src": "assets/images/soins-illustration-w768.avif",
+        "width": 768,
+        "height": 512
+      },
+      {
+        "src": "assets/images/soins-illustration-w960.avif",
+        "width": 960,
+        "height": 640
+      },
+      {
+        "src": "assets/images/soins-illustration.avif",
+        "width": 1000,
+        "height": 667
+      }
+    ],
+    "illustration": true
+  }
+}

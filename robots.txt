@@ -2,5 +2,9 @@ User-agent: *
 Allow: /
 Disallow: /Photos-client/
 Disallow: /Design%20UI%20UX.png.png
+Disallow: /docs/
+Disallow: /content/
+Disallow: /scripts/
+Disallow: /tests/
 
-Sitemap: https://najdassistance.com/sitemap.xml
+Sitemap: https://www.najdassistance.com/sitemap.xml

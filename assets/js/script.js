@@ -1,4 +1,16 @@
-'use strict';
+﻿'use strict';
+// Local file previews have no server to resolve directory index pages.
+// Published HTTP URLs retain their clean paths.
+if (window.location.protocol === 'file:') {
+  document.querySelectorAll('a[href]').forEach(link => {
+    const target = new URL(link.getAttribute('href'), document.baseURI);
+    if (target.protocol === 'file:' && target.pathname.endsWith('/')) {
+      target.pathname += 'index.html';
+      link.href = target.href;
+    }
+  });
+}
+
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#navigation');
 menuButton.addEventListener('click', () => {
@@ -44,7 +56,7 @@ document.querySelectorAll('dialog').forEach(dialog => {
   dialog.addEventListener('close', () => document.body.classList.remove('modal-open'));
 });
 const links = [...navigation.querySelectorAll('a')];
-if ('IntersectionObserver' in window) {
+if ('IntersectionObserver' in window && !document.body.classList.contains('editorial-page')) {
   const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
       if (entry.isIntersecting) links.forEach(link => link.classList.toggle('active', link.hash === '#' + entry.target.id));
@@ -88,3 +100,4 @@ languageOptions.addEventListener('keydown', event => {
     languageButtons[(index + (event.key === 'ArrowDown' ? 1 : -1) + languageButtons.length) % languageButtons.length].focus();
   }
 });
+

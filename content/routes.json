@@ -1,0 +1,82 @@
+[
+  {
+    "url": "/fr.html",
+    "file": "fr.html"
+  },
+  {
+    "url": "/",
+    "file": "index.html"
+  },
+  {
+    "url": "/blog/",
+    "file": "blog/index.html"
+  },
+  {
+    "url": "/ar/blog/",
+    "file": "ar/blog/index.html"
+  },
+  {
+    "url": "/blog/prix-ambulance-casablanca/",
+    "file": "blog/prix-ambulance-casablanca/index.html"
+  },
+  {
+    "url": "/ar/blog/prix-ambulance-casablanca/",
+    "file": "ar/blog/prix-ambulance-casablanca/index.html"
+  },
+  {
+    "url": "/blog/reserver-ambulance-casablanca/",
+    "file": "blog/reserver-ambulance-casablanca/index.html"
+  },
+  {
+    "url": "/ar/blog/reserver-ambulance-casablanca/",
+    "file": "ar/blog/reserver-ambulance-casablanca/index.html"
+  },
+  {
+    "url": "/blog/organiser-transport-sanitaire-maroc/",
+    "file": "blog/organiser-transport-sanitaire-maroc/index.html"
+  },
+  {
+    "url": "/ar/blog/organiser-transport-sanitaire-maroc/",
+    "file": "ar/blog/organiser-transport-sanitaire-maroc/index.html"
+  },
+  {
+    "url": "/blog/transfert-entre-cliniques/",
+    "file": "blog/transfert-entre-cliniques/index.html"
+  },
+  {
+    "url": "/ar/blog/transfert-entre-cliniques/",
+    "file": "ar/blog/transfert-entre-cliniques/index.html"
+  },
+  {
+    "url": "/blog/transport-apres-hospitalisation/",
+    "file": "blog/transport-apres-hospitalisation/index.html"
+  },
+  {
+    "url": "/ar/blog/transport-apres-hospitalisation/",
+    "file": "ar/blog/transport-apres-hospitalisation/index.html"
+  },
+  {
+    "url": "/blog/medecin-domicile-casablanca/",
+    "file": "blog/medecin-domicile-casablanca/index.html"
+  },
+  {
+    "url": "/ar/blog/medecin-domicile-casablanca/",
+    "file": "ar/blog/medecin-domicile-casablanca/index.html"
+  },
+  {
+    "url": "/blog/organiser-evacuation-sanitaire/",
+    "file": "blog/organiser-evacuation-sanitaire/index.html"
+  },
+  {
+    "url": "/ar/blog/organiser-evacuation-sanitaire/",
+    "file": "ar/blog/organiser-evacuation-sanitaire/index.html"
+  },
+  {
+    "url": "/blog/transport-funeraire-maroc/",
+    "file": "blog/transport-funeraire-maroc/index.html"
+  },
+  {
+    "url": "/ar/blog/transport-funeraire-maroc/",
+    "file": "ar/blog/transport-funeraire-maroc/index.html"
+  }
+]
