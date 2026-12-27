@@ -27,6 +27,16 @@ function buttons(lang,title,{kind='quote',position='middle',id='blog'}={}){const
 function cta(lang,title,position,id){const t=texts[lang];return `<section class="article-cta" aria-label="${esc(t.contact+' — '+(position==='top'?t.booking:position==='middle'?t.quote:t.availability))}"><div><strong>${t.help}</strong><p>${t.helpText}</p></div><div class="article-cta-actions">${buttons(lang,title,{kind:position==='top'?'booking':position==='bottom'?'availability':'quote',position,id})}</div></section>`;}
 function card(a,lang,from,heading='h3'){const c=a[lang],t=texts[lang];return `<article class="blog-card"><a class="blog-card-photo" href="${rel(from,articleURL(a,lang))}" tabindex="-1" aria-hidden="true">${image(a.image,c.title,from,{lazy:!(from===routes[lang] && a.id===live[0].id)})}<span class="blog-category">${esc(c.category)}</span>${imageData[a.image].illustration?`<small class="editorial-illustration">${t.image}</small>`:''}</a><div class="blog-card-body"><${heading}><a href="${rel(from,articleURL(a,lang))}">${esc(c.title)}</a></${heading}><p>${esc(c.description)}</p><a class="read-more" href="${rel(from,articleURL(a,lang))}" data-event="article_read_more" data-article="${a.id}">${t.more}<span class="sr-only"> : ${esc(c.title)}</span></a></div></article>`;}
 function preview(lang){const t=texts[lang],from=homes[lang];return `<!-- BLOG-PREVIEW-START --><section id="conseils" class="blog-preview section"><div class="container"><div class="section-heading"><h2>${t.blog}</h2><p>${lang==='fr'?'Articles, guides et réponses à vos questions pratiques.':'مقالات وأدلة وأجوبة عن أسئلتكم العملية.'}</p></div><div class="blog-grid">${live.slice(0,3).map(a=>card(a,lang,from)).join('')}</div><div class="blog-view-all"><a class="blog-outline" href="${rel(from,routes[lang])}">${t.all}</a></div></div></section><!-- BLOG-PREVIEW-END -->`;}
+const googleMapsURL='https://www.google.com/maps?cid=8752946401067954523';
+const googleReviewURL='https://search.google.com/local/writereview?placeid=ChIJ4V2LgzY9P4wRW3GwbWC2eHk';
+function googleFooter(footer,lang){
+ const ar=lang==='ar';
+ const pin='<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>';
+ const star='<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.3.9-4.5 4.4 1.1 6.2-5.7-3-5.7 3 1.1-6.2L3.2 9.6l6.2-.9Z"/></svg>';
+ const card=`<!-- GOOGLE-PROFILE-START --><section class="google-profile container" aria-label="${ar?'نجد للمساعدة على Google':'Najd Assistance sur Google'}"><div class="google-profile-heading"><span class="google-profile-pin">${pin}</span><div><h2>${ar?'تجدوننا على خرائط Google':'Retrouvez-nous sur Google Maps'}</h2><p>${ar?'اطّلعوا على بطاقة نجد للمساعدة وشاركوا تجربتكم.':'Consultez la fiche Najd Assistance et partagez votre expérience.'}</p></div></div><div class="google-profile-actions"><a class="google-map-link" href="${googleMapsURL}&amp;hl=${ar?'ar':'fr'}" target="_blank" rel="noopener noreferrer">${pin}${ar?'عرض على خرائط Google':'Voir sur Google Maps'}</a><a class="google-review-link" href="${googleReviewURL}&amp;hl=${ar?'ar':'fr'}" target="_blank" rel="noopener noreferrer">${star}${ar?'اتركوا تقييماً':'Laisser un avis'}</a></div></section><!-- GOOGLE-PROFILE-END -->`;
+ footer=footer.replace(/<!-- GOOGLE-PROFILE-START -->.*?<!-- GOOGLE-PROFILE-END -->/s,'');
+ return footer.replace('<div class="container footer-bottom">',card+'<div class="container footer-bottom">');
+}
 function shared(lang,from,alternate){
  const source=homeSource[lang],t=texts[lang];
  let header=source.match(/<header id="accueil">.*?<\/header>/s)[0];
@@ -40,7 +50,7 @@ function shared(lang,from,alternate){
   if(value==='fr.html')return `${key}="${rel(from,homes.fr)}"`;
   return all;
  });}
- header=urls(header);footer=urls(footer);fixed=urls(fixed);
+ header=urls(header);footer=googleFooter(urls(footer),lang);fixed=urls(fixed);
  // Language control goes to the corresponding translated page, never to an unrelated article.
  header=header.replace(/(<a[^>]*data-language="ar"[^>]*href=")[^"]*/g,`$1${rel(from,alternate.ar)}`).replace(/(<a[^>]*data-language="fr"[^>]*href=")[^"]*/g,`$1${rel(from,alternate.fr)}`);
  const homeMenuLink=rel(from,homes[lang])+'#accueil';
@@ -87,6 +97,7 @@ for(const lang of ['fr','ar']){
  home=home.replace(/(<a class="brand"[^>]*?) aria-label="[^"]*"/g,'$1').replace('aria-label="Choisir la langue"','aria-label="FR — Choisir la langue"').replace('aria-label="اختيار اللغة"','aria-label="AR — اختيار اللغة"');
  home=home.replace(/(<button class="gallery-item"[^>]*><img[^>]*alt=")[^"]*/g,'$1');
  if(!home.includes('class="persistent-contact"')) home=home.replace(/(<a class="floating-whatsapp".*?<div class="mobile-contact">.*?<\/div>)/s, `<div class="persistent-contact" role="region" aria-label="${lang==='fr'?'Contact direct permanent':'التواصل المباشر'}">$1</div>`);
+ home=home.replace(/<footer>.*?<\/footer>/s,footer=>googleFooter(footer,lang));
  save(fileFor(homes[lang]),home);
 }
 const pages=[{url:homes.fr,other:homes.ar},{url:homes.ar,other:homes.fr},{url:routes.fr,other:routes.ar},{url:routes.ar,other:routes.fr},...live.flatMap(a=>[{url:articleURL(a,'fr'),other:articleURL(a,'ar')},{url:articleURL(a,'ar'),other:articleURL(a,'fr')}])];
