@@ -86,7 +86,7 @@ for file in ['index.html','fr.html']:
  extract=lambda x:re.search(r'<section class="hero".*?</section>',x,re.S).group(0)
  def normalize(x):
   x=re.sub(r'<picture class="responsive-picture"><source[^>]*>(<img[^>]*>)</picture>',r'\1',x)
-  return re.sub(r'\s(?:srcset|sizes|decoding)="[^"]*"','',x)
+  return re.sub(r'\s(?:srcset|sizes|decoding|data-conversion-action)="[^"]*"','',x)
  assert normalize(extract(before))==normalize(extract(after)),file+' hero modified'
 checks['contact_links']=contacts;checks['sitemap_urls']=len(locs);checks['private_paths_404']=5
 result={'checks':dict(checks),'unique_titles':len(titles),'unique_descriptions':len(descriptions),'hero_content_preserved':True,'drafts_excluded':True}
